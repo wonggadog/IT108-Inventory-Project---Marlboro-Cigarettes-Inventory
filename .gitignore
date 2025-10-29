@@ -1,0 +1,30 @@
+# Java / NetBeans / Windows .gitignore
+
+# Build outputs
+/bin/
+/dist/
+/build/
+/classes/
+
+# NetBeans private config
+/nbproject/private/
+/nbproject/*-private.xml
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Java compiled classes
+*.class
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Archives (optional)
+# *.jar
+# *.zip

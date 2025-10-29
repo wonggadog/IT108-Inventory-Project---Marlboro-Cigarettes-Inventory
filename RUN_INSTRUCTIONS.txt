@@ -1,0 +1,38 @@
+IT108 Inventory - How to Run
+
+Prerequisites
+- Java JDK installed. Verify with:  java -version
+
+Option A: Use the prebuilt JAR (from project root)
+1) Open PowerShell
+2) Change to project root:
+   cd "D:\PROJECT PROGRAMS (NEW)\Wong-Naz-Azul\IT108INV - Wong, Naz, Azul"
+3) Run the JAR:
+   java -jar ".\dist\Comp_inventory.jar"
+
+Option B: Compile sources and run classes (no Ant required)
+1) From the project root, create output folder and compile:
+   mkdir bin
+   javac -d bin .\src\*.java
+2) Run the app (keeps working directory so text.txt is found):
+   java -cp "bin;src" Inventory
+
+Option B (from inside dist) – the command that worked for you
+- If you are inside the dist folder and already compiled to ..\bin:
+   java -cp "..\bin;..\src" Inventory
+
+Notes
+- Data source: the inventory is a tab-separated file named text.txt.
+  • If you run from the project root, keep text.txt in the project root.
+  • If you run from the dist folder or double-click the JAR, ensure there is a copy at dist\text.txt.
+- After adding an item, click "Display Inventory" to refresh the table.
+- If you see errors about cash input when paying, enter a valid number; Cancel will abort payment safely.
+
+Troubleshooting
+- Error: Unable to access jarfile .\dist\Comp_inventory.jar
+  • You are already in dist; run:  java -jar ".\Comp_inventory.jar"
+- JAR shows no inventory
+  • Ensure text.txt is in the same working directory you launched from.
+- "ant" not recognized
+  • Either install Apache Ant and run: ant clean jar
+  • Or use Option B (javac + java -cp) above.

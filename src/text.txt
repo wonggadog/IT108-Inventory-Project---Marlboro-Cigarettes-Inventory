@@ -1,0 +1,6 @@
+Marlboro Lights	98	1680.0
+Marlboro Ice Blast	99	1680.0
+Marlboro Ice Burst	100	1680.0
+Marlboro Purple Burst	55	1680.0
+Marlboro Black Menthol	100	1680.0
+Marlboro Cotton Candy	50	1640.0
